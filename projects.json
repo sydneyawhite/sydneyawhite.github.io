@@ -1,0 +1,64 @@
+[
+  {
+    "title": "Personal Portfolio Website",
+    "category": "Web",
+    "description": "A responsive multi-page portfolio that presents skills, background, and projects with consistent navigation.",
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Bootstrap"
+    ]
+  },
+  {
+    "title": "Campus Bites",
+    "category": "Web",
+    "description": "A student-focused food or dining website concept designed to make campus food information easier to explore.",
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Bootstrap"
+    ]
+  },
+  {
+    "title": "Console Store Application",
+    "category": "Programming",
+    "description": "A menu-driven console application that organizes products by category and demonstrates object-oriented programming fundamentals.",
+    "technologies": [
+      "C#",
+      ".NET",
+      "Object-Oriented Programming"
+    ]
+  },
+  {
+    "title": "Access Role Analysis",
+    "category": "Data",
+    "description": "An analysis concept for identifying roles with repetitive or redundant access profiles and entitlements.",
+    "technologies": [
+      "Python",
+      "Power BI",
+      "Data Analysis"
+    ]
+  },
+  {
+    "title": "Sales Trends Dashboard",
+    "category": "Data",
+    "description": "A dashboard concept for summarizing sales trends and turning business data into useful visual insights.",
+    "technologies": [
+      "Power BI",
+      "Excel",
+      "Data Visualization"
+    ]
+  },
+  {
+    "title": "Digital Business Improvement Proposal",
+    "category": "Business",
+    "description": "A business analysis proposal that connects customer-focused measures, process improvements, and technology opportunities.",
+    "technologies": [
+      "Business Analysis",
+      "Research",
+      "Presentation"
+    ]
+  }
+]

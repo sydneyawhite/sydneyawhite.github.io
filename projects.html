@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects | Sydney White</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css"><script src="script.js" defer></script>
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark site-navbar sticky-top"><div class="container">
+    <a class="navbar-brand fw-bold" href="index.html">Sydney White<span class="brand-dot">.</span></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="mainNav"><ul class="navbar-nav ms-auto align-items-lg-center">
+      <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li><li class="nav-item"><a class="nav-link" href="skills.html">Skills</a></li>
+      <li class="nav-item"><a class="nav-link" href="experience.html">Experience</a></li><li class="nav-item"><a class="nav-link active" aria-current="page" href="projects.html">Projects</a></li><li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      <li class="nav-item ms-lg-2"><button class="btn btn-sm btn-outline-light theme-toggle" type="button" aria-label="Toggle light and dark theme">☼ Theme</button></li>
+    </ul></div>
+  </div></nav>
+  <main class="page-main"><section class="section-pad"><div class="container">
+    <div class="row align-items-end g-3 mt-3 mb-4">
+      <div class="col-lg-7"><div class="filter-wrap" role="group" aria-label="Filter projects by category">
+        <button class="btn filter-btn active" type="button" data-filter="All" aria-pressed="true">All</button>
+        <button class="btn filter-btn" type="button" data-filter="Web" aria-pressed="false">Web</button>
+        <button class="btn filter-btn" type="button" data-filter="Programming" aria-pressed="false">Programming</button>
+        <button class="btn filter-btn" type="button" data-filter="Data" aria-pressed="false">Data</button>
+        <button class="btn filter-btn" type="button" data-filter="Business" aria-pressed="false">Business</button>
+      </div></div>
+      <div class="col-lg-5"><label class="visually-hidden" for="projectSearch">Search projects</label><input id="projectSearch" class="form-control search-input" type="search" placeholder="Search projects or technologies…" autocomplete="off"></div>
+    </div>
+    <p id="projectStatus" class="small text-secondary-custom" role="status" aria-live="polite">Loading projects…</p>
+    <div id="projectGrid" class="row g-4"></div>
+    <div id="projectError" class="alert alert-warning d-none mt-3" role="alert">Error </div>
+  </div></section></main>
+  <footer class="site-footer"><div class="container d-flex flex-column flex-md-row justify-content-between gap-2"><span>© <span class="current-year"></span> Sydney White</span><span>Built with HTML, CSS, JavaScript &amp; Bootstrap.</span></div></footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body></html>
